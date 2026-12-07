@@ -4,7 +4,7 @@
 
 [Скачать ibot2](https://ibot2.ru/skachat.html?utm_source=github&utm_medium=organic&utm_campaign=repository) · [Посмотреть возможности](https://ibot2.ru/?utm_source=github&utm_medium=organic&utm_campaign=repository) · [Инструкция](docs/INSTALLATION.md) · [Telegram](https://t.me/ibot2_ts) · [Releases](https://github.com/1gaSPb/Tiles-Survive-Auto-Bot/releases/latest)
 
-> Windows 10/11 · один EXE без установки · пробный период при первом запуске · интерфейс программы на русском языке
+> Windows 10/11 · один EXE без установки · ПК-клиент и эмуляторы (LDPlayer, MSI App Player) · песочница Sandboxie · Telegram-пульт · пробный период · интерфейс на русском
 
 ![Главное окно ibot2 — автоматизация Tiles Survive](https://ibot2.ru/assets/screenshot-ui.png?v=20261116)
 
@@ -20,6 +20,16 @@
 | Telegram-пульт | Старт, пауза, остановка, статус, скриншоты, марши, уведомления и часть настроек с телефона |
 
 [Все функции и ограничения](docs/FEATURES.md)
+
+## Почему ibot2
+
+- **Полный охват в одном EXE.** База, рейды и зомби, рудник, сбор с плит, энергия, питомцы, VIP и альянс — включаются по отдельности, без набора разных утилит.
+- **Управление с телефона.** Telegram-пульт: старт, пауза, статус, скриншоты, марши и часть настроек без доступа к ПК.
+- **Быстрый цикл.** Лёгкий нативный EXE работает по видимому окну игры, поэтому реакция и распознавание быстрые.
+- **ПК-клиент и эмуляторы.** Официальный клиент Tiles Survive, LDPlayer и MSI App Player находятся автоматически; другие эмуляторы — по ручному заголовку. Опционально — запуск в песочнице Sandboxie.
+- **Дёшево и без автосписаний.** Пробный период, затем простая оплата: 7 дней — 300 ₽ · 14 дней — 500 ₽ · 30 дней — 700 ₽; ключ добавляет срок к подписке.
+- **Без Python и установщика.** Готовый ibot2.exe.
+
 
 ## Быстрый старт
 
@@ -57,8 +67,9 @@
 
 - Windows 10/11 и права администратора.
 - Интернет для активации, обновлений и Telegram.
-- Официальный ПК-клиент Tiles Survive либо совместимый эмулятор.
+- Официальный ПК-клиент Tiles Survive либо эмулятор: LDPlayer и MSI App Player находятся автоматически, другие — по ручному заголовку окна.
 - Видимое и доступное окно игры; заблокированный или свёрнутый рабочий стол мешает автоматизации.
+- Опционально — песочница Sandboxie; для неё нужны проверка заголовка окна и корректная команда запуска игры.
 - Python не требуется.
 
 ## Безопасное скачивание
@@ -92,7 +103,7 @@
 
 ## English
 
-**ibot2 is a Windows automation assistant for Tiles Survive.** It handles repetitive base tasks, resource gathering, raids, mine routines and optional remote control through Telegram.
+**ibot2 is a Windows automation assistant for Tiles Survive.** It handles repetitive base tasks, resource gathering, raids, mine routines and optional remote control through Telegram. It works with the official PC client and emulators (LDPlayer, MSI App Player), can run inside the Sandboxie sandbox, ships as a single lightweight EXE, and stays inexpensive (7 days — 300 ₽ · 30 days — 700 ₽) with a free trial and no auto-renewals.
 
 [Download from the official website](https://ibot2.ru/skachat.html?utm_source=github&utm_medium=organic&utm_campaign=readme_en) · [Latest release](https://github.com/1gaSPb/Tiles-Survive-Auto-Bot/releases/latest) · [Support](https://t.me/ibot2_ts)
 
