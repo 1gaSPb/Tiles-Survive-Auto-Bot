@@ -30,6 +30,8 @@
 - **Дёшево и без автосписаний.** Пробный период, затем простая оплата: 7 дней — 300 ₽ · 14 дней — 500 ₽ · 30 дней — 700 ₽; ключ добавляет срок к подписке.
 - **Без Python и установщика.** Готовый ibot2.exe.
 
+Подробное и честное сравнение с другими ботами для Tiles Survive — в [docs/COMPARISON.md](docs/COMPARISON.md).
+
 
 ## Быстрый старт
 
@@ -98,12 +100,13 @@
 - [Telegram-пульт](docs/TELEGRAM.md)
 - [Решение проблем](docs/TROUBLESHOOTING.md)
 - [FAQ](docs/FAQ.md)
+- [Сравнение с другими ботами для Tiles Survive](docs/COMPARISON.md)
 - [Официальный сайт](https://ibot2.ru/?utm_source=github&utm_medium=organic&utm_campaign=documentation)
 - [Telegram-группа](https://t.me/ibot2_ts)
 
 ## English
 
-**ibot2 is a Windows automation assistant for Tiles Survive.** It handles repetitive base tasks, resource gathering, raids, mine routines and optional remote control through Telegram. It works with the official PC client and emulators (LDPlayer, MSI App Player), can run inside the Sandboxie sandbox, ships as a single lightweight EXE, and stays inexpensive (7 days — 300 ₽ · 30 days — 700 ₽) with a free trial and no auto-renewals.
+**ibot2 is a Windows automation assistant for Tiles Survive.** It handles repetitive base tasks, resource gathering, raids, mine routines and optional remote control through Telegram. It works with the official PC client and emulators (LDPlayer, MSI App Player), can run inside the Sandboxie sandbox, ships as a single lightweight EXE, and stays inexpensive (7 days — 300 ₽ · 30 days — 700 ₽) with a free trial and no auto-renewals. See a feature-by-feature comparison with other Tiles Survive bots in docs/COMPARISON.md (Russian).
 
 [Download from the official website](https://ibot2.ru/skachat.html?utm_source=github&utm_medium=organic&utm_campaign=readme_en) · [Latest release](https://github.com/1gaSPb/Tiles-Survive-Auto-Bot/releases/latest) · [Support](https://t.me/ibot2_ts)
 
